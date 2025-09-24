@@ -185,7 +185,7 @@ export default function MainContent() {
 
             <Grid xs={6}>
                 <div>
-                    <h2>متبقي حتى صلاة{prayersArray[nextPrayerIndex].displayName}</h2>
+                    <h2>متبقي حتى صلاة {prayersArray[nextPrayerIndex].displayName}</h2>
                     <h1>{remainingTime}</h1>
                 </div>
             </Grid>
